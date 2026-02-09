@@ -1,0 +1,59 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body{
+    animation: backgroundShift 0.5s ease-in-out infinite;
+}
+
+#seba{
+    height: 500px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    animation: seba 1s linear infinite;
+}
+
+@keyframes backgroundShift {
+    0%   { background-color: red; }
+    10%  { background-color: orange; }
+    20%  { background-color: yellow; }
+    30%  { background-color: blue; }
+    40%  { background-color: green; }
+    50%  { background-color: purple; }
+    60%  { background-color: grey; }
+    70%  { background-color: pink; }
+    80%  { background-color: black; }
+    90%  { background-color: lightgreen; }
+    100% { background-color: lightblue; }
+}
+
+@keyframes seba {
+    0%   { transform: translate(-50%, -50%) rotate(0deg); }
+    100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+
+#parola{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    animation: parola 0.5s ease-in-out infinite;
+}
+
+
+@keyframes parola {
+    0%   { color: lightblue; }
+    10%  { color: lightgreen; }
+    20%  { color: black; }
+    30%  { color: pink; }
+    40%  { color: grey; }
+    50%  { color: purple; }
+    60%  { color: green; }
+    70%  { color: blue; }
+    80%  { color: yellow; }
+    90%  { color: orange; }
+    100% { color: red; }
+}
